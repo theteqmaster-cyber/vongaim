@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vongai.vercel.app/sitemap.xml
+Sitemap: https://vongaim.vercel.app/sitemap.xml
