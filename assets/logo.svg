@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="c2Left" x1="10" y1="16" x2="32" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="c2Right" x1="54" y1="16" x2="32" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="c2Crown" x1="22" y1="8" x2="42" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3L57 17.5V46.5L32 61L7 46.5V17.5L32 3Z" fill="#0B1220"/>
+  <path d="M32 4.2L55.9 18.1V45.9L32 59.8L8.1 45.9V18.1L32 4.2Z" stroke="#1E293B" stroke-width="1.4"/>
+  <path d="M32 10L43 16.5L32 23L21 16.5L32 10Z" fill="url(#c2Crown)"/>
+  <path d="M14 21.5L21 25.5V44.5L14 40.5V21.5Z" fill="url(#c2Left)"/>
+  <path d="M14 21.5L32 32V40.5L21 34V25.5L14 21.5Z" fill="#A7F3D0" fill-opacity="0.92"/>
+  <path d="M50 21.5L43 25.5V44.5L50 40.5V21.5Z" fill="url(#c2Right)"/>
+  <path d="M50 21.5L32 32V40.5L43 34V25.5L50 21.5Z" fill="#5EEAD4" fill-opacity="0.85"/>
+  <path d="M24.5 47L32 42.5L39.5 47L32 52L24.5 47Z" fill="#F8FAFC"/>
+</svg>
