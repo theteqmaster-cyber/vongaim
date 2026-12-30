@@ -23,3 +23,7 @@ This portfolio exists to unify research highlights, biography, and outreach into
 ---
 
 *Vongai Mukwakwambi — Research Presented With Clarity.*
+
+---
+
+*Built by **Mphathisi Ndlovu** (`Teqmaster` / `Mphatic`) under **M.P.A.S** · [mphathisi.com](https://mphathisi.com) · [iDevMight29K](https://idevmight29k.vercel.app) · [@theteqmaster-cyber](https://github.com/theteqmaster-cyber)*
